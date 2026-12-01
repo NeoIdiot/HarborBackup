@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><TargetFramework>net10.0-windows</TargetFramework></PropertyGroup>
   <ItemGroup><ProjectReference Include="../HarborBackup.Core/HarborBackup.Core.csproj" /><ProjectReference Include="../HarborBackup.OneDrive/HarborBackup.OneDrive.csproj" /></ItemGroup>
-  <ItemGroup><InternalsVisibleTo Include="HarborBackup.Integration.Tests" /></ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.15" /><InternalsVisibleTo Include="HarborBackup.Integration.Tests" /></ItemGroup>
 </Project>
